@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luyinda Lowener Foundation | Community Charity & Empowerment</title>
+  <style>
+    :root {
+      --primary: #1b4332;
+      --secondary: #2d6a4f;
+      --gold: #d4a373;
+      --bg: #faf9f6;
+      --card: #ffffff;
+      --text: #1f2421;
+      --muted: #526058;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; scroll-behavior: smooth; }
+    header { background: var(--primary); color: #fff; padding: 1.25rem 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+    .logo { display: flex; align-items: center; gap: 0.75rem; }
+    .logo h1 { font-size: 1.3rem; }
+    .hero { background: linear-gradient(135deg, #1b4332 0%, #2d6a4f 100%); color: #fff; padding: 3.5rem 2rem; text-align: center; }
+    .hero h2 { font-size: 2.2rem; margin-bottom: 0.75rem; }
+    .hero p { max-width: 680px; margin: 0 auto 1.5rem; color: #d8f3dc; }
+    .container { max-width: 1050px; margin: 2.5rem auto; padding: 0 1.5rem; }
+    .section-title { text-align: center; margin-bottom: 2rem; }
+    .section-title h3 { font-size: 1.75rem; color: var(--primary); }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.5rem; margin-bottom: 3rem; }
+    .card { background: var(--card); border-radius: 12px; padding: 1.5rem; box-shadow: 0 4px 14px rgba(0,0,0,0.06); display: flex; flex-direction: column; justify-content: space-between; }
+    .progress-wrap { background: #e9ecef; border-radius: 999px; height: 10px; margin: 1rem 0 0.5rem; overflow: hidden; }
+    .progress-bar { background: var(--secondary); height: 100%; width: 0%; transition: width 0.4s ease; }
+    .stats { display: flex; justify-content: space-between; font-size: 0.85rem; font-weight: 600; color: var(--muted); margin-bottom: 1rem; }
+    .split-section { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; }
+    .tier-btns { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+    .tier-btn { flex: 1; padding: 0.6rem; border: 2px solid var(--secondary); background: #fff; color: var(--secondary); font-weight: 700; border-radius: 6px; cursor: pointer; }
+    .tier-btn.active, .tier-btn:hover { background: var(--secondary); color: #fff; }
+    .form-group { margin-bottom: 1rem; }
+    .form-group label { display: block; font-weight: 600; margin-bottom: 0.3rem; }
+    .form-group input, .form-group select { width: 100%; padding: 0.7rem; border: 1px solid #ced4da; border-radius: 6px; font-size: 0.95rem; }
+    .btn { background: var(--primary); color: #fff; border: none; padding: 0.75rem 1.25rem; border-radius: 6px; font-weight: 700; cursor: pointer; width: 100%; font-size: 1rem; transition: 0.2s; }
+    .btn:hover { background: #122e22; }
+    .btn-outline { background: transparent; border: 2px solid var(--primary); color: var(--primary); padding: 0.55rem 1rem; border-radius: 6px; font-weight: 700; cursor: pointer; width: 100%; transition: 0.2s; }
+    .btn-outline:hover { background: var(--primary); color: #fff; }
+    .supporter-item { padding: 0.75rem 0; border-bottom: 1px solid #e9ecef; display: flex; justify-content: space-between; font-size: 0.92rem; }
+    .empty-note { color: var(--muted); font-size: 0.9rem; font-style: italic; padding: 0.5rem 0; }
+    footer { text-align: center; padding: 2rem; background: #1b4332; color: #d8f3dc; margin-top: 3rem; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <!-- Custom Geometric SVG Emblem -->
+    <svg width="42" height="42" viewBox="0 0 42 42" fill="none">
+      <circle cx="21" cy="21" r="20" fill="#d4a373"/>
+      <path d="M21 11C16.5 11 13 14.5 13 19C13 25 21 31 21 31C21 31 29 25 29 19C29 14.5 25.5 11 21 11Z" fill="#1b4332"/>
+    </svg>
+    <div>
+      <h1>Luyinda Lowener Foundation</h1>
+      <span style="font-size: 0.85rem; color: #d8f3dc;">Sustainable Action &bull; Dignity &bull; Hope</span>
+    </div>
+  </div>
+  <a href="#donate-section" style="background: var(--gold); color: #1b4332; text-decoration: none; padding: 0.6rem 1.2rem; border-radius: 6px; font-weight: 700;">Make a Pledge</a>
+</header>
+
+<section class="hero">
+  <!-- Custom SVG Vector Graphic -->
+  <svg width="84" height="84" viewBox="0 0 84 84" fill="none" style="margin-bottom: 0.75rem;">
+    <circle cx="42" cy="42" r="40" stroke="#d4a373" stroke-width="2"/>
+    <path d="M26 48C26 39.1634 33.1634 32 42 32C50.8366 32 58 39.1634 58 48" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="42" cy="24" r="6" fill="#d4a373"/>
+    <path d="M22 54H62" stroke="#d4a373" stroke-width="3" stroke-linecap="round"/>
+  </svg>
+  <h2>Building Resilient Communities Together</h2>
+  <p>A grassroots initiative by Luyinda Lowener supporting local school greening, youth craft workshops, and girl-child hygiene drives.</p>
+</section>
+
+<div class="container">
+  <div class="section-title">
+    <h3>Community Outreach Drives</h3>
+    <p style="color: var(--muted);">Even UGX 5,000 buys 2 tree seedlings or a pack of sanitary pads. Choose a drive to support.</p>
+  </div>
+
+  <div class="grid-3">
+    <div class="card">
+      <div>
+        <h4>1. School Tree Planting Drive</h4>
+        <p style="font-size: 0.9rem; color: var(--muted); margin-top: 0.4rem;">Supplying 250 fruit and shade seedlings to partner primary schools around Kampala &amp; Wakiso.</p>
+        <div class="progress-wrap"><div class="progress-bar" id="bar-1" style="width: 0%;"></div></div>
+        <div class="stats"><span id="raised-1">UGX 0 raised</span><span>Goal: UGX 500,000</span></div>
+      </div>
+      <button type="button" class="btn-outline" onclick="selectCause('1')">Support This Drive</button>
+    </div>
+
+    <div class="card">
+      <div>
+        <h4>2. Youth Craft &amp; Sewing Workshop</h4>
+        <p style="font-size: 0.9rem; color: var(--muted); margin-top: 0.4rem;">Providing starter fabrics, needles, threads, and beads for 30 young women learning hands-on design.</p>
+        <div class="progress-wrap"><div class="progress-bar" id="bar-2" style="width: 0%;"></div></div>
+        <div class="stats"><span id="raised-2">UGX 0 raised</span><span>Goal: UGX 1,000,000</span></div>
+      </div>
+      <button type="button" class="btn-outline" onclick="selectCause('2')">Support This Drive</button>
+    </div>
+
+    <div class="card">
+      <div>
+        <h4>3. Girl-Child Sanitary Pad Drive</h4>
+        <p style="font-size: 0.9rem; color: var(--muted); margin-top: 0.4rem;">Distributing sanitary pads, soap, and hygiene education booklets to 120 schoolgirls.</p>
+        <div class="progress-wrap"><div class="progress-bar" id="bar-3" style="width: 0%;"></div></div>
+        <div class="stats"><span id="raised-3">UGX 0 raised</span><span>Goal: UGX 600,000</span></div>
+      </div>
+      <button type="button" class="btn-outline" onclick="selectCause('3')">Support This Drive</button>
+    </div>
+  </div>
+
+  <div id="donate-section" class="split-section">
+    <!-- DONATION PLEDGE FORM -->
+    <div class="card">
+      <div>
+        <h3 style="margin-bottom: 0.5rem; color: var(--primary);">Submit a Pledge</h3>
+        <p style="font-size: 0.9rem; color: var(--muted); margin-bottom: 1rem;">Pick a quick amount or type any amount you are comfortable with (minimum UGX 2,000). Leave your phone number so our team can coordinate with you.</p>
+        <div class="tier-btns">
+          <button type="button" class="tier-btn active" onclick="setAmount(5000, this)">5,000</button>
+          <button type="button" class="tier-btn" onclick="setAmount(10000, this)">10,000</button>
+          <button type="button" class="tier-btn" onclick="setAmount(20000, this)">20,000</button>
+          <button type="button" class="tier-btn" onclick="setAmount(50000, this)">50,000</button>
+        </div>
+        <form onsubmit="handleDonation(event)">
+          <div class="form-group">
+            <label>Pledge Amount (UGX)</label>
+            <input type="number" id="donAmount" value="5000" min="2000" required />
+          </div>
+          <div class="form-group">
+            <label>Select Outreach Drive</label>
+            <select id="donCause">
+              <option value="1">School Tree Planting Drive</option>
+              <option value="2">Youth Craft &amp; Sewing Workshop</option>
+              <option value="3">Girl-Child Sanitary Pad Drive</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" id="donName" required placeholder="e.g., Sarah K." />
+          </div>
+          <div class="form-group">
+            <label>Phone / WhatsApp Number</label>
+            <input type="tel" id="donPhone" required placeholder="e.g., 0772 000 000" />
+          </div>
+          <button type="submit" class="btn">Submit Pledge</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- VOLUNTEER & RECENT SUPPORTERS -->
+    <div class="card">
+      <div>
+        <h3 style="margin-bottom: 0.5rem; color: var(--primary);">Volunteer Your Time</h3>
+        <p style="font-size: 0.9rem; color: var(--muted); margin-bottom: 1rem;">No money to spare? Join us on outreach days to help pack supplies, plant trees, or mentor students.</p>
+        <form onsubmit="handleVolunteer(event)" style="margin-bottom: 1.5rem;">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" id="volName" required placeholder="Enter your full name" />
+          </div>
+          <div class="form-group">
+            <label>Phone / WhatsApp Number</label>
+            <input type="tel" id="volPhone" required placeholder="e.g., 0701 000 000" />
+          </div>
+          <div class="form-group">
+            <label>How would you like to help?</label>
+            <input type="text" id="volSkill" placeholder="e.g., Tree planting, Packing kits, Photography" required />
+          </div>
+          <button type="submit" class="btn" style="background: var(--secondary);">Submit Volunteer Sign-Up</button>
+        </form>
+
+        <h4 style="margin-bottom: 0.5rem;">Recent Community Pledges</h4>
+        <div id="supporterList">
+          <p class="empty-note" id="emptyPledgeMsg">No pledges submitted yet. Be the first to support!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  &copy; 2026 Luyinda Lowener Foundation Initiative. Small steps, real community impact.
+</footer>
+
+<script>
+  const totals = {
+    1: { raised: 0, goal: 500000, title: "Tree Planting" },
+    2: { raised: 0, goal: 1000000, title: "Craft Workshop" },
+    3: { raised: 0, goal: 600000, title: "Sanitary Drive" }
+  };
+
+  function selectCause(causeId) {
+    document.getElementById('donCause').value = causeId;
+    document.getElementById('donate-section').scrollIntoView({ behavior: 'smooth' });
+    document.getElementById('donName').focus();
+  }
+
+  function setAmount(val, btn) {
+    document.getElementById('donAmount').value = val;
+    document.querySelectorAll('.tier-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+  }
+
+  function handleDonation(e) {
+    e.preventDefault();
+    const amount = parseInt(document.getElementById('donAmount').value, 10);
+    const causeId = document.getElementById('donCause').value;
+    const name = document.getElementById('donName').value;
+    const phone = document.getElementById('donPhone').value;
+
+    totals[causeId].raised += amount;
+    const pct = Math.min(100, Math.round((totals[causeId].raised / totals[causeId].goal) * 100));
+    document.getElementById(`bar-${causeId}`).style.width = pct + '%';
+    document.getElementById(`raised-${causeId}`).innerText = `UGX ${totals[causeId].raised.toLocaleString()} raised`;
+
+    const emptyMsg = document.getElementById('emptyPledgeMsg');
+    if (emptyMsg) emptyMsg.remove();
+
+    const list = document.getElementById('supporterList');
+    const item = document.createElement('div');
+    item.className = 'supporter-item';
+    item.innerHTML = `<span><strong>${name}</strong> (${totals[causeId].title})</span><span>UGX ${amount.toLocaleString()}</span>`;
+    list.prepend(item);
+
+    alert(`Thank you, ${name}! Your pledge of UGX ${amount.toLocaleString()} has been recorded. We will reach out to you on ${phone}.`);
+    e.target.reset();
+    document.getElementById('donAmount').value = 5000;
+  }
+
+  function handleVolunteer(e) {
+    e.preventDefault();
+    const name = document.getElementById('volName').value;
+    const phone = document.getElementById('volPhone').value;
+    alert(`Thank you, ${name}! Your volunteer sign-up has been received. We will contact you on ${phone}.`);
+    e.target.reset();
+  }
+</script>
+</body>
+</html>
